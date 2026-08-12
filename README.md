@@ -1,8 +1,22 @@
 # Make Color Stamp Poster
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Turn one photograph into a pixel-aligned travel poster: the full scene becomes grayscale while one perforated postage-stamp window keeps the original color.
 
 ![Color stamp poster example](examples/demo-poster.png)
+
+## Gallery
+
+Every poster below was processed locally by this Skill. The four fictional source scenes were created specifically for this repository, so no third-party stock photos are redistributed.
+
+| Portrait street | Landscape railway |
+| --- | --- |
+| ![Fictional city street poster](examples/demo-poster.png) | ![Fictional alpine railway poster](examples/alpine-landscape-poster.png) |
+
+| Rainy night | Square coast |
+| --- | --- |
+| ![Fictional rainy alley poster](examples/rainy-alley-portrait-poster.png) | ![Fictional Mediterranean coast poster](examples/coast-square-poster.png) |
 
 The composition is deterministic and local. The script does not redraw the photograph, call a network service, or invent image content; the color window reuses the exact source pixels at the same coordinates.
 
@@ -50,7 +64,7 @@ Use `--no-text` for a clean version. Run the script with `--help` to see all con
 
 The included script performs no uploads and imports no networking library. You remain responsible for having the rights to process and publish your source photograph. Existing ownership marks are preserved by default.
 
-The repository's demonstration source is a fictional scene generated specifically for this project with OpenAI's image-generation tool. It does not depict an identified real location or person. No third-party stock photo is bundled.
+The repository's demonstration scenes were generated specifically for this project with OpenAI's image-generation tool. They do not depict identified real locations or people. No third-party stock photo is bundled. The original file for the first example is included so the local transformation can be reproduced; the additional gallery entries keep only the processed outputs to keep the repository smaller.
 
 ## License
 
