@@ -1,0 +1,4 @@
+interface:
+  display_name: "彩色邮票旅行海报"
+  short_description: "Create locally aligned grayscale-and-color stamp posters"
+  default_prompt: "Use $make-color-stamp-poster to turn my photo into a grayscale travel poster with a precisely aligned color stamp window."
